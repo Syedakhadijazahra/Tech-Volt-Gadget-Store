@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | TechVault</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="categories.html">Categories</a>
+            <a href="functionality.html">Products</a>
+            <a href="login.html">Login</a>
+            <a href="signup.html">Sign Up</a>
+        </nav>
+        <a class="logo" href="index.html">TechVault.</a>
+        <div class="header-actions">
+            <form action="categories.html" method="get" data-product-search>
+                <input type="search" name="search" aria-label="Search products" placeholder="Search gadgets...">
+                <button type="submit">Search</button>
+                <button type="button" class="search-clear" data-clear-search>Clear</button>
+            </form>
+            <a href="cart.html">Cart <span class="cart-count" aria-live="polite">0</span></a>
+        </div>
+    </header>
+
+    <main>
+        <section class="checkout-page">
+            <p>SECURE CHECKOUT</p>
+            <h1>Complete Your Order</h1>
+
+            <div class="checkout-empty" data-checkout-empty hidden>
+                <p>Your cart is empty. Add products before checking out.</p>
+                <a class="continue-shopping" href="categories.html">Continue Shopping</a>
+            </div>
+
+            <div class="checkout-layout" data-checkout-layout>
+                <form class="checkout-form" id="checkout-form" data-checkout-form>
+                    <h2>Delivery Information</h2>
+
+                    <label for="checkout-name">Full Name</label>
+                    <input type="text" id="checkout-name" name="full-name" autocomplete="name"
+                        placeholder="Enter your full name" required>
+
+                    <label for="checkout-email">Email Address</label>
+                    <input type="email" id="checkout-email" name="email" autocomplete="email"
+                        placeholder="name@example.com" required>
+
+                    <label for="checkout-phone">Phone Number</label>
+                    <input type="tel" id="checkout-phone" name="phone" autocomplete="tel"
+                        inputmode="tel" placeholder="+92 300 1234567" aria-describedby="phone-help"
+                        title="Enter a phone number containing 7 to 15 digits." required>
+                    <small id="phone-help">Enter a phone number containing 7 to 15 digits.</small>
+
+                    <label for="checkout-address">Complete Delivery Address</label>
+                    <textarea id="checkout-address" name="address" autocomplete="street-address"
+                        rows="4" placeholder="House/building, street, city, and postal code" required></textarea>
+
+                </form>
+
+                <aside class="checkout-summary">
+                    <h2>Order Summary</h2>
+                    <div data-checkout-items></div>
+                    <p class="checkout-total"><span>Total</span><strong data-checkout-total></strong></p>
+                </aside>
+                <button class="place-order-button" type="submit" form="checkout-form">Place Order</button>
+            </div>
+
+            <section class="checkout-confirmation" data-order-confirmation role="status" hidden>
+                <h2>Order Placed Successfully!</h2>
+                <p>Thank you, <strong data-order-customer></strong>. Your order has been received.</p>
+                <p>Order ID: <strong data-order-id></strong></p>
+                <p>Order total: <strong data-order-total></strong></p>
+                <a class="continue-shopping" href="categories.html">Continue Shopping</a>
+            </section>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <h2>TechVault</h2>
+        <p>Your Destination for Modern Technology.</p>
+        <p>&copy; 2026 TechVault. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

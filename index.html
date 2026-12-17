@@ -5,15 +5,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <a href="login.html">Login</a>
-             <a href="signup.html">signup</a>
-            <a href="index.html">Home</a>
-            <a href="catagories.html">Categories</a>
-            <a href="functaionality.html">functaionality</a>
+        
 
     <title>TechVault | Premium Gadget Store</title>
 
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
     
    
 </head>
@@ -29,25 +26,17 @@
 
     <!-- Header -->
     <header class="site-header">
-<<<<<<< Updated upstream
 
-        <h2 class="logo">TechVault.</h2>
 
-          <nav class="navbar">
-             <a href="login.html">Login</a>
-             <a href="signup.html">signup</a>
-            <a href="index.html">Home</a>
-            <a href="catagories.html">Categories</a>
-            <a href="functaionality.html">functaionality</a>
-            <a href="#contact">Contact</a>
-=======
-<nav class="navbar">
+        
+
+        <nav class="navbar">
             <a href="index.html">Home</a>
             <a href="categories.html">Categories</a>
             <a href="functionality.html">Products</a>
             <a href="login.html">Login</a>
             <a href="signup.html">Sign Up</a>
->>>>>>> Stashed changes
+
         </nav>
         <h2 class="logo">TechVault.</h2>
 
@@ -55,15 +44,16 @@
 
         <div class="header-actions">
 
-            <form action="#" method="get">
-                <input type="search" name="search"
+            <form action="categories.html" method="get" data-product-search>
+                <input type="search" name="search" aria-label="Search products"
                 placeholder="Search gadgets...">
                 <button type="submit">Search</button>
+                <button type="button" class="search-clear" data-clear-search>Clear</button>
             </form>
 
             <a href="login.html">My Account</a>
 
-            <a href="#">Cart</a>
+            <a href="cart.html">Cart <span class="cart-count" aria-live="polite">0</span></a>
 
         </div>
 
@@ -86,7 +76,7 @@
                     and advanced technology designed for your lifestyle.
                 </p>
 
-                <a href="catagories.html">Explore Collection</a>
+                <a href="categories.html">Explore Collection</a>
 
             </div>
 
@@ -129,13 +119,13 @@
             <h2>Technology Meets Innovation</h2>
 
             <p>
-                TechVault is an online destina tion for modern
+                TechVault is an online destination for modern
                 electronics and innovative gadgets. Our platform
                 brings together smartphones, laptops, headphones
                 and smart devices in one convenient place.
             </p>
 
-            <a href="catagories.html">Discover More</a>
+            <a href="categories.html">Discover More</a>
 
         </section>
 
@@ -151,9 +141,9 @@
                 Find the perfect technology for your everyday needs.
             </p>
 
-            <div class="catagory-container">
+            <div class="category-container">
 
-                <article class="catagory-card">
+                <article class="category-card">
 
                     <img src="images/smart phones.jpg"
                     alt="Smartphones">
@@ -162,12 +152,12 @@
 
                     <p>Discover the latest mobile devices.</p>
 
-                    <a href="catagories.html">Explore Now</a>
+                    <a href="categories.html">Explore Now</a>
 
                 </article>
 
 
-                <article class="catagory-card">
+                <article class="category-card">
 
                     <img src="images/laptop.jpg"
                     alt="Laptops">
@@ -176,26 +166,26 @@
 
                     <p>Powerful devices for work and study.</p>
 
-                    <a href="catagories.html">Explore Now</a>
+                    <a href="categories.html">Explore Now</a>
 
                 </article>
 
 
-                <article class="catagory-card">
+                <article class="category-card">
 
                     <img src="images/headphones.jpg"
-                    alt=" Noise cancelation Headphones">
+                    alt=" Noise cancellation Headphones">
 
                     <h3>Headphones</h3>
 
                     <p>Experience premium audio quality.</p>
 
-                    <a href="catagories.html">Explore Now</a>
+                    <a href="categories.html">Explore Now</a>
 
                 </article>
 
 
-                <article class="catagory-card">
+                <article class="category-card">
 
                     <img src="images/watch.jpg"
                     alt="Smart Watches">
@@ -204,7 +194,7 @@
 
                     <p>Explore modern wearable technology.</p>
 
-                    <a href="catagories.html">Explore Now</a>
+                    <a href="categories.html">Explore Now</a>
 
                 </article>
 
@@ -239,7 +229,8 @@
 
                     <p>Rs. 85,000</p>
 
-                    <a href="functaionality.html">View Details</a>
+                    <button type="button" data-add-product="premium-smartphone">Add to Cart</button>
+                    <a href="functionality.html">View Details</a>
 
                 </article>
 
@@ -257,7 +248,8 @@
 
                     <p>Rs. 145,000</p>
 
-                    <a href="functaionality.html">View Details</a>
+                    <button type="button" data-add-product="professional-laptop">Add to Cart</button>
+                    <a href="functionality.html">View Details</a>
 
                 </article>
 
@@ -275,7 +267,8 @@
 
                     <p>Rs. 5,000</p>
 
-                    <a href="functaionality.html">View Details</a>
+                    <button type="button" data-add-product="wireless-earbuds">Add to Cart</button>
+                    <a href="functionality.html">View Details</a>
 
                 </article>
 
@@ -293,59 +286,62 @@
 
                     <p>Rs. 8,000</p>
 
-                    <a href="functaionality.html">View Details</a>
+                    <button type="button" data-add-product="smart-watch">Add to Cart</button>
+                    <a href="functionality.html">View Details</a>
 
                 </article>
 
                   <article class="product-card">
 
-                    <img src="images/car bluetooth.jpg.jpg"
+                    <img src="images/car bluetooth.jpg"
                     alt="Car Bluetooth">
 
                     <p>Accessories</p>
 
-                    <h3>CAR BlUTOOTH</h3>
+                    <h3>CAR BLUETOOTH</h3>
 
                     <p>Stay connected with smart features.</p>
 
                     <p>Rs. 10,000</p>
 
-                    <a href="functaionality.html">View Details</a>
+                    <button type="button" data-add-product="car-bluetooth">Add to Cart</button>
+                    <a href="functionality.html">View Details</a>
 
                 </article>
                  <article class="product-card">
 
-                    <img src="images/EARBUDS.jpg"
-                    alt="EARBUDS">
 
-                    <p>WEARABLES</p>
+                      <img src="images/earbuds.jpg" alt="Earbuds">
+                      <p>WEARABLES</p>
+                      <h3>Wireless Earbuds</h3>
+                      <p>Stay connected with smart features.</p>
+                      <p>Rs. 5,000</p>
+                      <button type="button" data-add-product="wireless-earbuds">Add to Cart</button>
+                      <a href="functionality.html">View Details</a>
 
-                    <h3>Earbuds</h3>
+                 </article>
 
-                    <p>Stay connected with smart features.</p>
+                   <article class="product-card">
 
-                    <p>Rs. 5,000</p>
+                   <img src="images/4 in 1 retractable charger.jpg"
+                    alt="4 in 1 retractable charger">
 
-                    <a href="functaionality.html">View Details</a>
+                   <p>Accessories</p>
 
-                      <article class="product-card">
+                   <h3>4 in 1 Retractable Charger</h3>
 
-                    <img src="images/4 in 1 retractable car fast charger.jpg"
-                    alt="4 in 1 reteactablr charger">
-
-                    <p>Accessories</p>
-
-                    <h3>4 in 1 retractable charger</h3>
-
-                    <p>Stay connected with smart features.</p>
+                       <p>Stay connected with smart features.</p>
 
                     <p>Rs. 7,000</p>
 
-                    <a href="functaionality.html">View Details</a>
+                    <button type="button" data-add-product="retractable-charger">Add to Cart</button>
+                     <a href="functionality.html">View Details</a>
 
-                </article>
+                   </article>
+                    
+                
 
-                </article>
+               
                  
                 <article class="product-card">
 
@@ -360,7 +356,8 @@
 
                     <p>Rs. 15,000</p>
 
-                    <a href="functaionality.html">View Details</a>
+                    <button type="button" data-add-product="air-tester">Add to Cart</button>
+                    <a href="functionality.html">View Details</a>
 
                 </article>
 
@@ -383,7 +380,7 @@
                     a smarter digital lifestyle with TechVault.
                 </p>
 
-                <a href="catagories.html">Shop Now</a>
+                <a href="categories.html">Shop Now</a>
 
             </div>
 
@@ -475,8 +472,8 @@
                 <h3>Quick Links</h3>
 
                 <a href="index.html">Home</a>
-                <a href="catagories.html">Categories</a>
-                <a href="functaionality.html">Products</a>
+                <a href="categories.html">Categories</a>
+                <a href="functionality.html">Products</a>
                 <a href="login.html">My Account</a>
                 <a href="signup.html">My Account</a>
 

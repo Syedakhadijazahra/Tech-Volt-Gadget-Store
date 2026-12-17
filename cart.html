@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart | TechVault</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="categories.html">Categories</a>
+            <a href="functionality.html">Products</a>
+            <a href="login.html">Login</a>
+            <a href="signup.html">Sign Up</a>
+        </nav>
+        <a class="logo" href="index.html">TechVault.</a>
+        <div class="header-actions">
+            <form action="categories.html" method="get" data-product-search>
+                <input type="search" name="search" aria-label="Search products" placeholder="Search gadgets...">
+                <button type="submit">Search</button>
+                <button type="button" class="search-clear" data-clear-search>Clear</button>
+            </form>
+            <a href="cart.html">Cart <span class="cart-count" aria-live="polite">0</span></a>
+        </div>
+    </header>
+
+    <main>
+        <section class="cart-page">
+            <p>YOUR SHOPPING CART</p>
+            <h1>Shopping Cart</h1>
+            <div class="cart-items" data-cart-items aria-live="polite"></div>
+            <div class="cart-summary" data-cart-summary></div>
+            <p class="checkout-message" data-checkout-message role="status" hidden></p>
+            <button class="checkout-button" type="button" data-checkout disabled>Proceed to Checkout</button>
+            <a class="continue-shopping" href="categories.html">Continue Shopping</a>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <h2>TechVault</h2>
+        <p>Your Destination for Modern Technology.</p>
+        <p>&copy; 2026 TechVault. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
