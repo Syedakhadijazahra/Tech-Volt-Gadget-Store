@@ -131,7 +131,7 @@ function renderProductList(searchText) {
 
   const normalizedSearch = searchText.trim().toLowerCase();
   const matchingProducts = products.filter(function (product) {
-    return (product.name + " " + product.category).toLowerCase().includes(normalizedSearch);
+    return product.name.toLowerCase().includes(normalizedSearch);
   });
 
   productList.replaceChildren();
@@ -167,7 +167,7 @@ function renderProductList(searchText) {
 
   const status = document.querySelector("[data-search-status]");
   if (status) {
-    status.textContent = matchingProducts.length ? matchingProducts.length + " product(s) found." : "No products match your search. Try another keyword.";
+    status.textContent = matchingProducts.length ? matchingProducts.length + " product(s) found." : "No products found. Try another search.";
   }
 }
 
@@ -373,6 +373,9 @@ document.addEventListener("DOMContentLoaded", function () {
       searchInput.value = initialSearch;
     }
     renderProductList(initialSearch);
+    if (initialSearch) {
+      productList.scrollIntoView();
+    }
 
     if (searchInput) {
       searchInput.addEventListener("input", function () {
@@ -383,9 +386,14 @@ document.addEventListener("DOMContentLoaded", function () {
 
   document.querySelectorAll("[data-product-search]").forEach(function (form) {
     form.addEventListener("submit", function (event) {
+      const input = form.querySelector("input[name='search']");
       if (productList) {
         event.preventDefault();
-        renderProductList(form.querySelector("input[name='search']").value);
+        renderProductList(input.value);
+        productList.scrollIntoView();
+      } else {
+        event.preventDefault();
+        window.location.href = "categories.html?search=" + encodeURIComponent(input.value) + "#products";
       }
     });
   });
